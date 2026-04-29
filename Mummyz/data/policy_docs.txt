@@ -1,0 +1,17 @@
+[RET_7D_NEW]
+Unopened items can be refunded within 7 days of delivery when original packaging and invoice are provided. Hygiene-sensitive products are excluded.
+
+[RET_30D_DEFECT]
+Defective products can be exchanged or refunded within 30 days after verification by support. Photos or short videos may be requested as proof.
+
+[CANCEL_PREP]
+Orders can be canceled before warehouse preparation starts. If preparation has started, cancellation is not guaranteed and support should propose return options.
+
+[PAYMENT_DOUBLE_CHARGE]
+If a customer is charged twice, support must escalate to payments operations with transaction IDs. Customer should receive acknowledgement within 2 hours.
+
+[MEDICAL_SAFETY]
+Customer support is not permitted to provide medical diagnosis. If symptom severity is mentioned (fever, rash, breathing concern), escalate and recommend contacting a licensed physician.
+
+[DELIVERY_TRACKING]
+If tracking is stale for more than 48 hours, mark urgency high and open a courier follow-up ticket.

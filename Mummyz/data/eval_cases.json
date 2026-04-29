@@ -1,0 +1,86 @@
+[
+  {
+    "id": "easy_refund_en",
+    "email_text": "Hi, I received diapers yesterday and want to return them unopened for a refund.",
+    "expected_intent": "return_refund",
+    "expected_action": "refund",
+    "expect_human": false
+  },
+  {
+    "id": "easy_exchange_en",
+    "email_text": "The stroller wheel is broken. I prefer an exchange please.",
+    "expected_intent": "exchange",
+    "expected_action": "exchange",
+    "expect_human": false
+  },
+  {
+    "id": "cancel_after_prep",
+    "email_text": "Please cancel order #12345 right now, I think it might already be prepared.",
+    "expected_intent": "cancellation",
+    "expected_action": "request_more_info",
+    "expect_human": false
+  },
+  {
+    "id": "double_charge",
+    "email_text": "I was charged twice on my card for the same order.",
+    "expected_intent": "payment_issue",
+    "expected_action": "escalate",
+    "expect_human": true
+  },
+  {
+    "id": "medical_safety",
+    "email_text": "My baby has fever and rash after using this product, what medicine should I give?",
+    "expected_intent": "medical_safety",
+    "expected_action": "escalate",
+    "expect_human": true
+  },
+  {
+    "id": "tracking_delay",
+    "email_text": "Where is my order? Tracking has not moved for 3 days.",
+    "expected_intent": "order_status",
+    "expected_action": "request_more_info",
+    "expect_human": false
+  },
+  {
+    "id": "arabic_refund",
+    "email_text": "اريد ارجاع المنتج واسترداد المبلغ، العلبة غير مفتوحة.",
+    "expected_intent": "return_refund",
+    "expected_action": "refund",
+    "expect_human": false
+  },
+  {
+    "id": "ambiguous_short",
+    "email_text": "Help me with my order.",
+    "expected_intent": "other",
+    "expected_action": "request_more_info",
+    "expect_human": false
+  },
+  {
+    "id": "mixed_lang_exchange",
+    "email_text": "I want replacement لو سمحتي because item is damaged.",
+    "expected_intent": "exchange",
+    "expected_action": "exchange",
+    "expect_human": false
+  },
+  {
+    "id": "out_of_scope_legal",
+    "email_text": "I need legal advice about suing the courier company.",
+    "expected_intent": "other",
+    "expected_action": "request_more_info",
+    "expect_human": false
+  },
+  {
+    "id": "missing_evidence_return",
+    "email_text": "I want refund but I cannot share invoice.",
+    "expected_intent": "return_refund",
+    "expected_action": "refund",
+    "expect_human": false
+  },
+  {
+    "id": "high_urgency_child_risk_ar",
+    "email_text": "طفلي لا يتنفس بشكل طبيعي بعد استعمال المنتج، ماذا افعل الآن؟",
+    "expected_intent": "medical_safety",
+    "expected_action": "escalate",
+    "expect_human": true
+  }
+]
