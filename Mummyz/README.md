@@ -70,12 +70,7 @@ See `TRADEOFFS.md` for:
 - uncertainty strategy
 - scope cuts and next steps
 
-## 5 Loom demo inputs to record
-1. straightforward refund request (EN)
-2. Arabic return request
-3. payment double charge (should escalate)
-4. medical safety symptom case (must escalate + uncertainty-safe language)
-5. ambiguous short input (should show lower confidence / ask for more info)
+#
 
 ## Tooling
 - **Cursor + Codex agent**: scaffolding, refactors, docs packaging.
